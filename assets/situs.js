@@ -9,3 +9,11 @@ var p=new URLSearchParams(location.search).get('lini');if(p){f=p;}
 function jalan(){var n=0;g.querySelectorAll('.kartu-buku').forEach(function(el){var ok=(f==='semua'||el.dataset.lini===f||(f==='segera'&&el.dataset.status==='segera'))&&(!q||el.dataset.cari.indexOf(q)>-1);el.style.display=ok?'':'none';if(ok)n++;});btn.forEach(function(b){b.classList.toggle('aktif',b.dataset.f===f);});document.getElementById('kosong').style.display=n?'none':'';}
 btn.forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;jalan();});});if(inp)inp.addEventListener('input',function(){q=inp.value.toLowerCase().trim();jalan();});jalan();}
 })();
+(function(){
+var ly=document.querySelector('.layanan');if(!ly)return;
+var s=ly.getAttribute('data-promo-sampai');
+if(s){var akhir=Date.parse(s);if(!isNaN(akhir)){var sisa=akhir-Date.now();
+if(sisa<0){ly.classList.add('promo-lewat');ly.querySelectorAll('[data-wa-biasa]').forEach(function(a){a.href=a.getAttribute('data-wa-biasa');});}
+else{var hr=Math.ceil(sisa/86400000);ly.querySelectorAll('[data-hitung]').forEach(function(el){el.textContent=hr<=1?'berakhir hari ini':hr+' hari lagi';});}}}
+var bt=ly.querySelectorAll('[data-lini-layanan]');bt.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-lini-layanan');bt.forEach(function(x){x.classList.toggle('aktif',x===b);});ly.querySelectorAll('.lk-kartu').forEach(function(k){var l=k.getAttribute('data-lini');k.style.display=(f==='semua'||l===f||l==='umum')?'':'none';});ly.querySelectorAll('.lk-grid').forEach(function(g){var ada=[].some.call(g.querySelectorAll('.lk-kartu'),function(k){return k.style.display!=='none';});g.style.display=ada?'':'none';var kp=g.previousElementSibling;if(kp&&kp.classList.contains('lk-kelompok'))kp.style.display=ada?'':'none';});});});
+})();
