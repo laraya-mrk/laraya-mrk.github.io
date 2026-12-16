@@ -81,6 +81,7 @@ footer.situs{background:#14171f;color:#c8ccd4;padding:56px 0 30px;margin-top:40p
 .lk-tautan{font-weight:600;font-size:.93rem}.lk-kartu.unggulan .lk-tautan{color:var(--aksen)}
 .lk-hubungi{margin-top:auto;justify-content:center;width:100%}.lk-kartu.unggulan .lk-hubungi{background:var(--aksen);border-color:var(--aksen);color:#1b1b1b}.lk-kartu.unggulan .lk-hubungi:hover{color:#1b1b1b}
 .lk-catatan{margin-top:26px;max-width:52em}
+.lk-template{margin:0 0 22px;padding:12px 16px;border-left:4px solid var(--aksen);background:rgba(0,0,0,.03);border-radius:6px;max-width:52em}.lk-template a{color:inherit;text-decoration:underline}
 .lk-ket{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:5px;font-size:.86rem;color:var(--redup)}.lk-ket li{padding-left:14px;position:relative}.lk-ket li::before{content:'';position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--aksen)}.lk-ket b{color:var(--utama)}.lk-ket s{opacity:.7}
 .lk-kartu.unggulan .lk-ket{color:rgba(255,255,255,.82)}.lk-kartu.unggulan .lk-ket b{color:var(--aksen)}
 .lk-kelompok{margin:10px 0 22px}.lk-kelompok+.lk-grid{margin-bottom:12px}.lk-grid+.lk-kelompok{margin-top:56px;padding-top:40px;border-top:1px solid var(--garis)}.lk-kelompok h2{margin:0 0 6px}.lk-kelompok h2 span{font:600 .8rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--redup);margin-left:6px;vertical-align:middle}.lk-kelompok p{margin:0;color:var(--redup);max-width:46em}
